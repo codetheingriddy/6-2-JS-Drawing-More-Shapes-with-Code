@@ -14,8 +14,8 @@ void draw(){
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
-  
-
+  rect(10,350,1405,14);
+line(140,29,70,125)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
